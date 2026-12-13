@@ -115,6 +115,7 @@ export const projects = [
     ],
     stack: ['Python', 'Streamlit', 'Hugging Face', 'MongoDB'],
     link: 'https://sentiment-tube-nikhil-deo.streamlit.app/',
+    videoLink: 'https://youtu.be/8yRKXjZ0lvc',
   },
   {
     id: 'edubuddy',

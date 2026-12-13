@@ -181,7 +181,7 @@ export const education = [
     title: 'Master of Computer Applications',
     org: 'Institute of Management and Career Courses',
     board: 'Savitribai Phule Pune University',
-    result: 'Currently studying.',
+    result: 'Currently studying. Part of the Placement Cell Core Team.',
   },
   {
     tag: 'Graduated',
@@ -215,7 +215,7 @@ export const assistantKB = [
   { keys: ['skill', 'stack', 'tech', 'language', 'framework', 'know'], answer: 'Languages: Python, Java, C and JavaScript. Frameworks: React, Node.js, Express.js, Streamlit and FastAPI. Databases: MySQL, PostgreSQL, ClickHouse SQL and MongoDB. Tools: Power BI, GitHub and Hugging Face.' },
   { keys: ['fireai', 'intern', 'work', 'experience', 'job', 'analyst'], answer: 'Nikhil was a Business & Tech Analyst Intern at FireAI (remote, June to Nov 2025). He wrote business SQL, built real-time client dashboards, analysed Google and Meta Ads, created KGQ/KPI datasets for LLM training, fine-tuned and tested the LLM, and did data modelling and ETL.' },
   { keys: ['project', 'built', 'portfolio', 'edubuddy', 'sentiment', 'hopmail'], answer: 'Three main projects: EduBuddy, an educational platform with notes, YouTube embeds and login (nikhil-deo-edu-platform.vercel.app); Sentimental Hub, sentiment analysis for YouTube comments using Hugging Face, MongoDB and Streamlit (sentiment-tube-nikhil-deo.streamlit.app); and HopMail, an AI email classification and routing system built with FastAPI, React, MySQL, Gmail API and Ollama (Llama 3.1).' },
-  { keys: ['education', 'study', 'college', 'degree', 'mca', 'bsc', 'cgpa', 'university'], answer: 'MCA at the Institute of Management and Career Courses, SPPU (Sept 2026 to June 2028). Before that, a B.Sc. in Computer Science at PVG College of Science, SPPU, with a CGPA of 8.31 (A+). H.S.C at Abasaheb Garware College (54.17%) and S.S.C at Muktangan English School (90.20%).' },
+  { keys: ['education', 'study', 'college', 'degree', 'mca', 'bsc', 'cgpa', 'university', 'placement cell'], answer: 'MCA at the Institute of Management and Career Courses, SPPU (Sept 2026 to June 2028), and part of the Placement Cell Core Team. Before that, a B.Sc. in Computer Science at PVG College of Science, SPPU, with a CGPA of 8.31 (A+). H.S.C at Abasaheb Garware College (54.17%) and S.S.C at Muktangan English School (90.20%).' },
   { keys: ['meme', 'social', 'instagram', 'followers', 'brand', 'campaign', 'maharashtrians', 'paav', 'page'], answer: 'Since 2022 Nikhil has run two Instagram meme pages, Maharashtrians Meme (@maharashtriansmemeofficial) and Meme Paav (@memepaav), with 168K+ and 46K+ followers, doing campaigns with Everest, Zee Studios, Rapido, Saregama, inDrive India, Jio Cinema, Lotus 36 and more.' },
   { keys: ['german', 'deutsch', 'certif', 'course'], answer: 'Certifications: Python for ML (Oak Academy), the German Foundation Course Levels 1 & 2 (SPPU), FitEins (Goethe-Institut) and Front-end Web Development (AISECT).' },
   { keys: ['contact', 'email', 'hire', 'reach', 'linkedin', 'available'], answer: 'Email nikhildeoofficial@gmail.com or message him on LinkedIn. You can also use the contact form on this page.' },

@@ -63,7 +63,7 @@ export const techStack = [
   {
     title: 'Languages & Frameworks',
     tagline: 'What I build with.',
-    items: ['Python', 'Java', 'C', 'JavaScript', 'React', 'Node.js', 'Express.js', 'XML Feeds'],
+    items: ['Python', 'Java', 'C', 'JavaScript', 'React', 'Node.js', 'Express.js', 'Streamlit', 'FastAPI', 'XML Feeds'],
   },
   {
     title: 'Databases',
@@ -196,7 +196,7 @@ export const education = [
 
 // Knowledge base for the on-site chat assistant (answers only from the resume)
 export const assistantKB = [
-  { keys: ['skill', 'stack', 'tech', 'language', 'framework', 'know'], answer: 'Languages: Python, Java, C and JavaScript. Frameworks: React, Node.js, Express.js and XML Feeds. Databases: MySQL, PostgreSQL, ClickHouse SQL and MongoDB. Tools: Power BI, GitHub and Hugging Face.' },
+  { keys: ['skill', 'stack', 'tech', 'language', 'framework', 'know'], answer: 'Languages: Python, Java, C and JavaScript. Frameworks: React, Node.js, Express.js, Streamlit and FastAPI. Databases: MySQL, PostgreSQL, ClickHouse SQL and MongoDB. Tools: Power BI, GitHub and Hugging Face.' },
   { keys: ['fireai', 'intern', 'work', 'experience', 'job', 'analyst'], answer: 'Nikhil was a Business & Tech Analyst Intern at FireAI (remote, June to Nov 2025). He wrote business SQL, built real-time client dashboards, analysed Google and Meta Ads, created KGQ/KPI datasets for LLM training, fine-tuned and tested the LLM, and did data modelling and ETL.' },
   { keys: ['project', 'built', 'portfolio', 'edubuddy', 'sentiment'], answer: 'Two main projects: EduBuddy, an educational platform with notes, YouTube embeds and login (nikhil-deo-edu-platform.vercel.app), and Sentimental Hub, sentiment analysis for YouTube comments using Hugging Face, MongoDB and Streamlit (sentiment-tube-nikhil-deo.streamlit.app).' },
   { keys: ['education', 'study', 'college', 'degree', 'mca', 'bsc', 'cgpa', 'university'], answer: 'MCA at the Institute of Management and Career Courses, SPPU (Sept 2026 to June 2028). Before that, a B.Sc. in Computer Science at PVG College of Science, SPPU, with a CGPA of 8.31 (A+). H.S.C at Abasaheb Garware College (54.17%) and S.S.C at Muktangan English School (90.20%).' },

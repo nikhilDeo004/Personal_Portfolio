@@ -162,7 +162,7 @@ button { font: inherit; color: inherit; }
 .certs li + li { margin-top: 4px; }
 
 /* ─── Projects: folder cards in a row ──────────────── */
-.project-row { display: grid; grid-template-columns: repeat(2, minmax(0, 440px)); gap: 28px; }
+.project-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .folder-wrap { display: flex; flex-direction: column; gap: 14px; }
 .folder { all: unset; cursor: pointer; display: block; position: relative; aspect-ratio: 16 / 10; margin-top: 14px; }
 .folder-back { position: absolute; inset: 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 4px 14px 14px 14px; }
@@ -410,6 +410,7 @@ a:hover .roll-inner, button:hover .roll-inner, a:focus-visible .roll-inner, butt
 
 /* Responsive */
 @media (max-width: 1100px) {
+  .project-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-pill a { padding: 7px 9px; font-size: 0.8rem; }
   .hero-grid { grid-template-columns: 1fr 1fr; }
   .hero-grid .hero-right { grid-column: 1 / -1; }

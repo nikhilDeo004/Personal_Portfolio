@@ -87,36 +87,6 @@ export const certifications = [
 // type: 'case-study' shows "Read case study", otherwise "View project"
 export const projects = [
   {
-    id: 'edubuddy',
-    title: 'EduBuddy',
-    type: 'project',
-    caption: 'An educational platform built with Agile.',
-    label: 'Educational platform',
-    summary: 'A learning platform, built and deployed in iterations using Agile practices.',
-    highlights: [
-      'Built and deployed iteratively using Agile development practices.',
-      'Folded in user feedback and kept improving features.',
-      'Features include note-taking, embedded YouTube videos and login authentication.',
-    ],
-    stack: ['Agile', 'Authentication', 'YouTube embeds'],
-    link: 'https://nikhil-deo-edu-platform.vercel.app/',
-  },
-  {
-    id: 'sentimental-hub',
-    title: 'Sentimental Hub',
-    type: 'project',
-    caption: 'Sentiment analysis for YouTube comments.',
-    label: 'Machine learning',
-    summary: 'A sentiment analysis platform for YouTube comments.',
-    highlights: [
-      'Developed a sentiment analysis platform for YouTube comments.',
-      'Built the website with Streamlit.',
-      'Worked with Hugging Face ML models and MongoDB.',
-    ],
-    stack: ['Python', 'Streamlit', 'Hugging Face', 'MongoDB'],
-    link: 'https://sentiment-tube-nikhil-deo.streamlit.app/',
-  },
-  {
     id: 'hopmail',
     title: 'HopMail',
     type: 'project',
@@ -130,6 +100,36 @@ export const projects = [
     ],
     stack: ['FastAPI', 'React', 'MySQL', 'Gmail API', 'Ollama (Llama 3.1)'],
     videoLink: 'https://www.youtube.com/playlist?list=PLPshFj0ZdZo4',
+  },
+  {
+    id: 'sentimental-hub',
+    title: 'Sentiment Analysis',
+    type: 'project',
+    caption: 'Sentiment analysis for YouTube comments.',
+    label: 'Machine learning',
+    summary: 'A sentiment analysis platform for YouTube comments.',
+    highlights: [
+      'Developed a sentiment analysis platform for YouTube comments.',
+      'Built the website with Streamlit.',
+      'Worked with Hugging Face ML models and MongoDB.',
+    ],
+    stack: ['Python', 'Streamlit', 'Hugging Face', 'MongoDB'],
+    link: 'https://sentiment-tube-nikhil-deo.streamlit.app/',
+  },
+  {
+    id: 'edubuddy',
+    title: 'EduBuddy',
+    type: 'project',
+    caption: 'An educational platform built with Agile.',
+    label: 'Educational platform',
+    summary: 'A learning platform, built and deployed in iterations using Agile practices.',
+    highlights: [
+      'Built and deployed iteratively using Agile development practices.',
+      'Folded in user feedback and kept improving features.',
+      'Features include note-taking, embedded YouTube videos and login authentication.',
+    ],
+    stack: ['Agile', 'Authentication', 'YouTube embeds'],
+    link: 'https://nikhil-deo-edu-platform.vercel.app/',
   },
 ];
 

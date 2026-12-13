@@ -51,6 +51,11 @@ export function DetailModal({ project, onClose }) {
             <RollText>Open live project</RollText> <span className="arrow">↗</span>
           </a>
         )}
+        {project.videoLink && (
+          <a href={project.videoLink} target="_blank" rel="noreferrer" className="btn btn-solid">
+            <RollText>Watch YouTube video</RollText> <span className="arrow">↗</span>
+          </a>
+        )}
       </div>
     </div>
   );
